@@ -1,0 +1,47 @@
+/* Universal Selectors */
+*{
+    font-family: Arial, sans-serif;
+}
+
+/* Element Selectors */
+h1{
+        color: darkblue;
+        
+    }
+ p{
+        color:#555;
+        line-height: 1.6;
+}
+
+/* Class Selectors . */
+.intro{
+        font-style: italic;
+}
+.highlight{
+        background-color: #f0f8ff;
+        padding: 8px;
+}
+.box{
+        border: 1px solid #ccc;
+        padding: 16px;
+        text-align: center;
+}
+/* ID Selectors  # */
+#header{
+        color: #2c3e50;
+        font-size: 32px;
+}
+
+/* Grouping Selector */
+h2,h3{
+        color: #34495e;
+}
+
+/* pseudo class selector */
+.hov:hover{
+        color: red;
+        font-size: 20px;
+}
+
+
+    
